@@ -1,0 +1,10 @@
+# Desktop development / testing environment (Python 3.9 - 3.12 recommended)
+kivy==2.3.0
+kivymd==1.2.0
+pillow
+plyer
+certifi
+pytest
+
+# Android packaging is done with buildozer (see README.md); the on-device
+# dependency list lives in buildozer.spec -> requirements.
